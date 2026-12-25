@@ -18,7 +18,7 @@ const UI={
 const P=window.PAGE;
 const here=location.pathname.split("/").pop()||"";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const phone=src=>`<div class="phone"><img src="${esc(src)}" alt="" loading="lazy"></div>`;
+const phone=src=>`<div class="phone"><img src="${esc(src)}" alt=""></div>`;
 const pick=(o,L)=>L&&o.ar?o.ar:o.en||o;
 
 function render(L){
