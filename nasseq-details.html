@@ -1,40 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nasseq AI | Case Study</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
-    <style>
-        :root { --paper:#e8d9c5; --ink:#22191a; --burgundy:#6d1f2f; --rule:#877274; }
-        body { margin:0; font-family:"Newsreader",serif; background:var(--paper); color:var(--ink); }
-        .wrap { width:min(980px,92%); margin:0 auto; padding:2rem 0 3rem; }
-        h1 { color:var(--burgundy); margin-bottom:.4rem; }
-        .meta { font-family:"Work Sans",sans-serif; font-size:.8rem; text-transform:uppercase; letter-spacing:.1em; color:#544244; }
-        .rule { border-top:3px double var(--rule); margin:1rem 0 1.4rem; }
-        .grid { display:grid; gap:1rem; grid-template-columns:repeat(2,1fr); }
-        img { width:100%; border:1px solid var(--rule); background:#fff; display:block; object-fit:contain; }
-        .actions { display:flex; gap:.8rem; flex-wrap:wrap; margin-top:1.2rem; }
-        .link { display:inline-block; font-family:"Work Sans",sans-serif; text-transform:uppercase; letter-spacing:.1em; font-size:.72rem; color:var(--burgundy); }
-        @media (max-width:700px){ .grid{grid-template-columns:1fr;} }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nasseq AI — writing assistant · Rana AlMadhoun</title>
+<meta name="description" content="Nasseq AI, a Chrome extension for formatting, restructuring and translating Arabic and English text in web editors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <main class="wrap">
-        <p class="meta">Case Study</p>
-        <h1>Nasseq AI - Writing Assistant</h1>
-        <p>Chrome extension that improves readability, formatting, and instant translation while users write in browser-based editors.</p>
-        <div class="rule"></div>
-        <div class="grid">
-            <img src="nasseq_loqo.png" alt="Nasseq AI screenshot">
-            <img src="nasseq_loqo.png" alt="Nasseq AI screenshot">
-        </div>
-        <div class="actions">
-            <a class="link" href="https://chromewebstore.google.com/detail/nasseq-ai-%E2%80%94-writing-assis/pldippbhhbndokciofafmflkgdinnbke" target="_blank" rel="noopener noreferrer">Open Chrome Store</a>
-            <a class="link" href="index.html#projects">Back to projects</a>
-        </div>
-    </main>
+<div id="app"><noscript><main class="wrap"><h1>Nasseq AI — writing assistant</h1><p>Nasseq AI, a Chrome extension for formatting, restructuring and translating Arabic and English text in web editors.</p><p><a href="index.html">Back to the portfolio</a></p></main></noscript></div>
+<script>
+window.PAGE={
+ "name": [
+  "Nasseq AI — writing assistant",
+  "Nasseq AI — مساعد الكتابة"
+ ],
+ "pitch": [
+  "A Chrome extension that improves readability, formatting and instant translation while you write in browser-based editors.",
+  "إضافة Chrome تحسّن وضوح النص وتنسيقه وتترجمه فورًا أثناء الكتابة في محررات المتصفح."
+ ],
+ "hero": {
+  "ext": "nasseq_loqo.png"
+ },
+ "links": [
+  {
+   "href": "https://chromewebstore.google.com/detail/nasseq-ai-%E2%80%94-writing-assis/pldippbhhbndokciofafmflkgdinnbke",
+   "t": [
+    "Open in Chrome Web Store",
+    "افتحها في متجر Chrome"
+   ]
+  }
+ ],
+ "about": [
+  [
+   "Nasseq AI works where people already write: web pages, Google Docs and Word Online. It formats, restructures and translates Arabic and English text without leaving the editor, and it is live on the Chrome Web Store.",
+   "تعمل Nasseq AI حيث يكتب الناس أصلًا: صفحات الويب وGoogle Docs وWord Online. تنسّق النصوص العربية والإنجليزية وتعيد هيكلتها وتترجمها دون مغادرة المحرر، وهي منشورة على متجر Chrome."
+  ]
+ ],
+ "sections": [],
+ "tech": [
+  "Chrome extension",
+  "Manifest V3",
+  "JavaScript",
+  "Groq LLM API"
+ ]
+};
+</script>
+<script src="assets/project.js"></script>
 </body>
 </html>
