@@ -3,7 +3,6 @@
 const ORDER=[
  {href:"maktub-details.html",t:["Maktub","مكتوب"]},
  {href:"nasseq-details.html",t:["Nasseq AI","Nasseq AI"]},
- {href:"recipes-details.html",t:["AI Recipe Generator","مولّد الوصفات بالذكاء الاصطناعي"]},
  {href:"bio-haiwi-details.html",t:["Bio-Haiwi","Bio-Haiwi"]},
  {href:"xfile-details.html",t:["xFile","xFile"]}
 ];
